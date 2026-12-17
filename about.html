@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story | Trex Bakery — Home-Baked Heritage &amp; Craft</title>
+  <meta name="description" content="Learn how Trex Bakery started from a single home oven and wild sourdough starter to become a beloved neighborhood artisan bakery." />
+  <link rel="canonical" href="https://www.trexbakery.com/about.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50/40 text-stone-800 font-sans antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-100 shadow-sm">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold text-amber-900">
+        <span class="bg-amber-700 text-white px-2.5 py-1 rounded-lg">TB</span>
+        <span>Trex Bakery</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-8 font-medium text-stone-700">
+        <li><a href="index.html" class="hover:text-amber-700">Home</a></li>
+        <li><a href="menu.html" class="hover:text-amber-700">Menu</a></li>
+        <li><a href="about.html" class="text-amber-700 font-bold">Our Story</a></li>
+        <li><a href="reviews.html" class="hover:text-amber-700">Reviews</a></li>
+        <li><a href="contact.html" class="hover:text-amber-700">Contact &amp; Map</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-4" id="nav-auth-container">
+        <a href="login.html" class="bg-amber-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full">Member Login</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-700" aria-label="Menu">☰</button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-6 py-4 space-y-3">
+      <a href="index.html" class="block">Home</a>
+      <a href="menu.html" class="block">Menu</a>
+      <a href="about.html" class="block font-bold text-amber-700">Our Story</a>
+      <a href="reviews.html" class="block">Reviews</a>
+      <a href="contact.html" class="block">Contact &amp; Map</a>
+      <a href="login.html" class="block text-amber-700 font-semibold">Member Login</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+    <section class="grid md:grid-cols-2 gap-12 items-center">
+      <img
+        src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=900&q=80"
+        alt="Baker shaping fresh bread dough on a flour-dusted wooden table"
+        class="rounded-3xl shadow-xl object-cover h-[420px] w-full"
+      />
+      <div class="space-y-5">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-700">From Our Home Kitchen</span>
+        <h1 class="text-4xl font-extrabold text-stone-900">Why We Bake Slow</h1>
+        <p class="text-stone-600 leading-relaxed">
+          Trex Bakery began on a Sunday morning with one cast-iron Dutch oven, locally milled stone-ground flour, and a passion for honest food. Instead of commercial yeast and factory shortcuts, we rely on time, temperature, and hand-craftsmanship.
+        </p>
+        <p class="text-stone-600 leading-relaxed">
+          Every loaf ferments for a full day to unlock deep flavor and easy digestibility. Whether you're picking up warm morning croissants or ordering a custom birthday centerpiece, you're tasting food made with genuine care.
+        </p>
+        <div class="pt-2">
+          <a href="contact.html" class="inline-block bg-amber-700 hover:bg-amber-800 text-white font-semibold px-6 py-3 rounded-full transition">Visit Our Bakery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-white p-8 rounded-2xl border border-amber-100 shadow-sm">
+        <h2 class="text-xl font-bold text-amber-900 mb-2">01. Zero Preservatives</h2>
+        <p class="text-sm text-stone-600">Only pure butter, free-range eggs, unbleached flours, and fresh seasonal fruit—never artificial mixes.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl border border-amber-100 shadow-sm">
+        <h2 class="text-xl font-bold text-amber-900 mb-2">02. Baked to Order</h2>
+        <p class="text-sm text-stone-600">We bake in small daily batches so your bread and pastries arrive warm, never sitting on a shelf overnight.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl border border-amber-100 shadow-sm">
+        <h2 class="text-xl font-bold text-amber-900 mb-2">03. Community First</h2>
+        <p class="text-sm text-stone-600">We partner with local farmers for honey, berries, and dairy, keeping every bite rooted in our neighborhood.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-stone-950 text-stone-400 py-8 text-center text-sm">
+    &copy; 2026 Trex Bakery • <a href="mailto:orders@trexbakery.com" class="text-amber-400">orders@trexbakery.com</a>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

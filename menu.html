@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Trex Bakery — Artisan Breads, Cakes &amp; Pastries</title>
+  <meta name="description" content="Explore Trex Bakery's daily menu of sourdough breads, French pastries, cinnamon rolls, and custom occasion cakes." />
+  <link rel="canonical" href="https://www.trexbakery.com/menu.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50/40 text-stone-800 font-sans antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-100 shadow-sm">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold text-amber-900">
+        <span class="bg-amber-700 text-white px-2.5 py-1 rounded-lg">TB</span>
+        <span>Trex Bakery</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-8 font-medium text-stone-700">
+        <li><a href="index.html" class="hover:text-amber-700">Home</a></li>
+        <li><a href="menu.html" class="text-amber-700 font-bold">Menu</a></li>
+        <li><a href="about.html" class="hover:text-amber-700">Our Story</a></li>
+        <li><a href="reviews.html" class="hover:text-amber-700">Reviews</a></li>
+        <li><a href="contact.html" class="hover:text-amber-700">Contact &amp; Map</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-4" id="nav-auth-container">
+        <a href="login.html" class="bg-amber-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full">Member Login</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-700" aria-label="Menu">☰</button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-6 py-4 space-y-3">
+      <a href="index.html" class="block">Home</a>
+      <a href="menu.html" class="block font-bold text-amber-700">Menu</a>
+      <a href="about.html" class="block">Our Story</a>
+      <a href="reviews.html" class="block">Reviews</a>
+      <a href="contact.html" class="block">Contact &amp; Map</a>
+      <a href="login.html" class="block text-amber-700 font-semibold">Member Login</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h1 class="text-4xl font-extrabold text-stone-900">Our Daily Bake Menu</h1>
+      <p class="mt-3 text-stone-600">Pre-order via email at <a href="mailto:orders@trexbakery.com" class="text-amber-700 font-semibold underline">orders@trexbakery.com</a> for guaranteed morning pickup.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Item 1 -->
+      <article class="bg-white rounded-2xl shadow border border-amber-100 overflow-hidden flex flex-col">
+        <img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=800&q=80" alt="Classic Country Sourdough" class="h-52 w-full object-cover" loading="lazy" />
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-700">Artisan Bread</span>
+            <h2 class="text-xl font-bold mt-1">Classic Country Sourdough</h2>
+            <p class="text-sm text-stone-600 mt-2">Stone-ground wheat, water, sea salt, and wild levain fermented 24 hours.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t flex justify-between items-center">
+            <span class="font-extrabold text-lg text-stone-900">$8.00</span>
+            <a href="mailto:orders@trexbakery.com?subject=Order:%20Country%20Sourdough" class="text-sm bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-4 py-2 rounded-full">Order via Email</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 2 -->
+      <article class="bg-white rounded-2xl shadow border border-amber-100 overflow-hidden flex flex-col">
+        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80" alt="Warm Cinnamon Brioche Rolls" class="h-52 w-full object-cover" loading="lazy" />
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-700">Morning Pastry</span>
+            <h2 class="text-xl font-bold mt-1">Brown-Butter Cinnamon Rolls</h2>
+            <p class="text-sm text-stone-600 mt-2">Pillowy brioche swirled with Ceylon cinnamon and Madagascar vanilla bean glaze.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t flex justify-between items-center">
+            <span class="font-extrabold text-lg text-stone-900">$5.00</span>
+            <a href="mailto:orders@trexbakery.com?subject=Order:%20Cinnamon%20Rolls" class="text-sm bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-4 py-2 rounded-full">Order via Email</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 3 -->
+      <article class="bg-white rounded-2xl shadow border border-amber-100 overflow-hidden flex flex-col">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Almond Frangipane Croissant" class="h-52 w-full object-cover" loading="lazy" />
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-700">Viennoiserie</span>
+            <h2 class="text-xl font-bold mt-1">Toasted Almond Croissant</h2>
+            <p class="text-sm text-stone-600 mt-2">Double-baked flaky croissant filled with roasted almond cream and sliced almonds.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t flex justify-between items-center">
+            <span class="font-extrabold text-lg text-stone-900">$5.50</span>
+            <a href="mailto:orders@trexbakery.com?subject=Order:%20Almond%20Croissant" class="text-sm bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-4 py-2 rounded-full">Order via Email</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 4 -->
+      <article class="bg-white rounded-2xl shadow border border-amber-100 overflow-hidden flex flex-col">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Dark Chocolate Fudge Cake" class="h-52 w-full object-cover" loading="lazy" />
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-700">Celebration Cakes</span>
+            <h2 class="text-xl font-bold mt-1">8" Triple Chocolate Truffle Cake</h2>
+            <p class="text-sm text-stone-600 mt-2">Serves 10–12. Custom inscription included upon request.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t flex justify-between items-center">
+            <span class="font-extrabold text-lg text-stone-900">$42.00</span>
+            <a href="mailto:orders@trexbakery.com?subject=Order:%20Chocolate%20Truffle%20Cake" class="text-sm bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-4 py-2 rounded-full">Order via Email</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 5 -->
+      <article class="bg-white rounded-2xl shadow border border-amber-100 overflow-hidden flex flex-col">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80" alt="Sea Salt Chocolate Chip Cookies" class="h-52 w-full object-cover" loading="lazy" />
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-700">Cookies</span>
+            <h2 class="text-xl font-bold mt-1">Brown-Butter Choc Chunk (Box of 6)</h2>
+            <p class="text-sm text-stone-600 mt-2">Crisp edges, chewy centers, dark chocolate chunks, and flaky Maldon sea salt.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t flex justify-between items-center">
+            <span class="font-extrabold text-lg text-stone-900">$14.00</span>
+            <a href="mailto:orders@trexbakery.com?subject=Order:%20Cookie%20Box" class="text-sm bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-4 py-2 rounded-full">Order via Email</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 6 -->
+      <article class="bg-white rounded-2xl shadow border border-amber-100 overflow-hidden flex flex-col">
+        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=800&q=80" alt="Strawberry Chantilly Cupcakes" class="h-52 w-full object-cover" loading="lazy" />
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase text-amber-700">Cupcakes</span>
+            <h2 class="text-xl font-bold mt-1">Berry Mascarpone Cupcakes (6-Pack)</h2>
+            <p class="text-sm text-stone-600 mt-2">Light vanilla bean sponge topped with whipped mascarpone and fresh strawberries.</p>
+          </div>
+          <div class="mt-4 pt-4 border-t flex justify-between items-center">
+            <span class="font-extrabold text-lg text-stone-900">$18.00</span>
+            <a href="mailto:orders@trexbakery.com?subject=Order:%20Berry%20Cupcakes" class="text-sm bg-amber-100 hover:bg-amber-200 text-amber-900 font-semibold px-4 py-2 rounded-full">Order via Email</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="bg-stone-950 text-stone-400 py-8 text-center text-sm">
+    &copy; 2026 Trex Bakery • <a href="mailto:orders@trexbakery.com" class="text-amber-400">orders@trexbakery.com</a>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

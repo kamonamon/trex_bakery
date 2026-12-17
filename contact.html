@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Location | Trex Bakery</title>
+  <meta name="description" content="Find Trex Bakery on Google Maps, send custom cake inquiries to orders@trexbakery.com, or check our daily pickup hours." />
+  <link rel="canonical" href="https://www.trexbakery.com/contact.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50/40 text-stone-800 font-sans antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-100 shadow-sm">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold text-amber-900">
+        <span class="bg-amber-700 text-white px-2.5 py-1 rounded-lg">TB</span>
+        <span>Trex Bakery</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-8 font-medium text-stone-700">
+        <li><a href="index.html" class="hover:text-amber-700">Home</a></li>
+        <li><a href="menu.html" class="hover:text-amber-700">Menu</a></li>
+        <li><a href="about.html" class="hover:text-amber-700">Our Story</a></li>
+        <li><a href="reviews.html" class="hover:text-amber-700">Reviews</a></li>
+        <li><a href="contact.html" class="text-amber-700 font-bold">Contact &amp; Map</a></li>
+      </ul>
+      <div class="hidden md:flex items-center gap-4" id="nav-auth-container">
+        <a href="login.html" class="bg-amber-700 text-white text-sm font-semibold px-5 py-2.5 rounded-full">Member Login</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-stone-700" aria-label="Menu">☰</button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-6 py-4 space-y-3">
+      <a href="index.html" class="block">Home</a>
+      <a href="menu.html" class="block">Menu</a>
+      <a href="about.html" class="block">Our Story</a>
+      <a href="reviews.html" class="block">Reviews</a>
+      <a href="contact.html" class="block font-bold text-amber-700">Contact &amp; Map</a>
+      <a href="login.html" class="block text-amber-700 font-semibold">Member Login</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h1 class="text-4xl font-extrabold text-stone-900">Visit or Email Trex Bakery</h1>
+      <p class="mt-3 text-stone-600">Have a custom celebration cake request or catering inquiry? Reach out directly or stop by for pickup.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10 items-start">
+      <!-- Business Contact Card & Inquiry Form -->
+      <div class="bg-white p-8 rounded-3xl shadow-md border border-amber-100 space-y-6">
+        <div class="space-y-2">
+          <h2 class="text-2xl font-bold text-stone-900">Direct Business Contact</h2>
+          <p class="text-stone-600">
+            <strong>Business Email:</strong>
+            <a href="mailto:orders@trexbakery.com" class="text-amber-700 font-bold hover:underline">orders@trexbakery.com</a>
+          </p>
+          <p class="text-stone-600"><strong>Address:</strong> Plot 14 Baker's Lane, Kololo, Kampala</p>
+          <p class="text-stone-600"><strong>Pickup Hours:</strong> Monday – Saturday, 7:00 AM – 7:00 PM</p>
+        </div>
+
+        <form action="mailto:orders@trexbakery.com" method="post" enctype="text/plain" class="space-y-4 pt-4 border-t">
+          <h3 class="font-bold text-lg text-stone-900">Send a Quick Email Inquiry</h3>
+          <div>
+            <label for="sender-name" class="block text-sm font-semibold mb-1">Your Name</label>
+            <input id="sender-name" name="Name" type="text" required class="w-full border border-stone-300 rounded-xl px-4 py-2.5 focus:ring-2 focus:ring-amber-600 outline-none" />
+          </div>
+          <div>
+            <label for="sender-email" class="block text-sm font-semibold mb-1">Your Email</label>
+            <input id="sender-email" name="Email" type="email" required class="w-full border border-stone-300 rounded-xl px-4 py-2.5 focus:ring-2 focus:ring-amber-600 outline-none" />
+          </div>
+          <div>
+            <label for="order-details" class="block text-sm font-semibold mb-1">Order or Message</label>
+            <textarea id="order-details" name="Message" rows="4" required placeholder="Cake flavor, date needed, or pastry box quantity..." class="w-full border border-stone-300 rounded-xl px-4 py-2.5 focus:ring-2 focus:ring-amber-600 outline-none"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-amber-700 hover:bg-amber-800 text-white font-bold py-3 rounded-full shadow transition">
+            Compose Email to orders@trexbakery.com
+          </button>
+        </form>
+      </div>
+
+      <!-- Embedded Google Map -->
+      <div class="bg-white p-4 rounded-3xl shadow-md border border-amber-100">
+        <h2 class="text-xl font-bold text-stone-900 px-2 pb-3">Find Us on Google Maps</h2>
+        <div class="rounded-2xl overflow-hidden h-[460px] w-full">
+          <iframe
+            title="Trex Bakery Location Map"
+            src="https://www.google.com/maps?q=Kololo,+Kampala,+Uganda&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-stone-950 text-stone-400 py-8 text-center text-sm">
+    &copy; 2026 Trex Bakery • <a href="mailto:orders@trexbakery.com" class="text-amber-400">orders@trexbakery.com</a>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

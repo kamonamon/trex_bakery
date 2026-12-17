@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trex Bakery | Artisan Home Bakery, Custom Cakes &amp; Fresh Sourdough</title>
+  <meta name="description" content="Trex Bakery is a handcrafted home bakery offering warm sourdough loaves, custom celebration cakes, buttery croissants, and local delivery." />
+  <meta name="keywords" content="Trex Bakery, home bakery, custom cakes, fresh sourdough bread, artisan pastries, bakery near me" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.trexbakery.com/index.html" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:title" content="Trex Bakery | Handcrafted Home Bakery" />
+  <meta property="og:description" content="Small-batch sourdough, decadent custom cakes, and warm pastries baked fresh daily." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:type" content="website" />
+
+  <!-- LocalBusiness Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Trex Bakery",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80",
+    "email": "orders@trexbakery.com",
+    "telephone": "+256-700-123456",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Plot 14 Baker's Lane, Kololo",
+      "addressLocality": "Kampala",
+      "addressCountry": "UG"
+    },
+    "servesCuisine": "Artisan Breads, Pastries & Custom Cakes",
+    "priceRange": "$$",
+    "openingHours": "Mo-Sa 07:00-19:00"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-amber-50/40 text-stone-800 font-sans antialiased">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-100 shadow-sm">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between" aria-label="Main Navigation">
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-amber-900">
+        <span class="bg-amber-700 text-white px-2.5 py-1 rounded-lg">TB</span>
+        <span>Trex Bakery</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 font-medium text-stone-700">
+        <li><a href="index.html" class="text-amber-700 font-bold">Home</a></li>
+        <li><a href="menu.html" class="hover:text-amber-700 transition">Menu</a></li>
+        <li><a href="about.html" class="hover:text-amber-700 transition">Our Story</a></li>
+        <li><a href="reviews.html" class="hover:text-amber-700 transition">Reviews</a></li>
+        <li><a href="contact.html" class="hover:text-amber-700 transition">Contact &amp; Map</a></li>
+      </ul>
+
+      <div class="hidden md:flex items-center gap-4" id="nav-auth-container">
+        <a href="login.html" class="bg-amber-700 hover:bg-amber-800 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow transition">
+          Member Login
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-stone-700 hover:bg-amber-100" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-amber-100 px-6 py-4 space-y-3">
+      <a href="index.html" class="block font-bold text-amber-700">Home</a>
+      <a href="menu.html" class="block text-stone-700">Menu</a>
+      <a href="about.html" class="block text-stone-700">Our Story</a>
+      <a href="reviews.html" class="block text-stone-700">Reviews</a>
+      <a href="contact.html" class="block text-stone-700">Contact &amp; Map</a>
+      <a href="login.html" class="inline-block bg-amber-700 text-white px-4 py-2 rounded-full text-sm font-semibold">Member Login</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-amber-950 via-amber-900 to-stone-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+          <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-400/30 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+            Fresh From Our Home Oven Daily
+          </span>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+            Small-Batch Baking With <span class="text-amber-400">Big Heart &amp; Soul.</span>
+          </h1>
+          <p class="text-lg text-amber-100/90 max-w-xl leading-relaxed">
+            At Trex Bakery, every loaf is naturally leavened for 24 hours and every cake is frosted by hand using real butter, organic flour, and zero preservatives.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="menu.html" class="bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-7 py-3.5 rounded-full shadow-lg transition">
+              Explore Today's Menu
+            </a>
+            <a href="contact.html" class="border border-amber-300/50 hover:bg-white/10 text-white font-semibold px-7 py-3.5 rounded-full transition">
+              Order Custom Cake
+            </a>
+          </div>
+          <div class="pt-4 flex items-center gap-6 text-sm text-amber-200">
+            <div><strong class="text-white text-lg">4.9 ★</strong> Google Rating</div>
+            <div>•</div>
+            <div><strong class="text-white text-lg">100%</strong> Real Butter &amp; Organic Grain</div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80"
+            alt="Freshly baked crusty sourdough loaves at Trex Bakery"
+            class="rounded-3xl shadow-2xl object-cover w-full h-[440px] border-4 border-amber-500/20"
+          />
+          <div class="absolute -bottom-6 -left-6 bg-white text-stone-900 p-5 rounded-2xl shadow-xl hidden sm:block">
+            <p class="text-xs font-bold uppercase text-amber-700">Today's Hot Batch</p>
+            <p class="font-extrabold text-lg">Rosemary Sea-Salt Sourdough</p>
+            <p class="text-sm text-stone-500">Out of the oven at 8:00 AM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Signatures -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20" aria-labelledby="featured-heading">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 id="featured-heading" class="text-3xl sm:text-4xl font-extrabold text-stone-900">Signature Bakes</h2>
+        <p class="mt-3 text-stone-600">Hand-shaped, slow-fermented, and baked to golden perfection in our home kitchen.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-amber-100">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Flaky French butter croissants" class="w-full h-60 object-cover" loading="lazy" />
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-stone-900">27-Layer Butter Croissants</h3>
+              <span class="text-amber-700 font-extrabold">$4.50</span>
+            </div>
+            <p class="text-stone-600 text-sm mb-4">Laminated over three days with cultured European-style butter for a honeycomb crumb.</p>
+            <a href="menu.html" class="text-amber-700 font-semibold text-sm hover:underline">View in Menu &rarr;</a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-amber-100">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Dark chocolate ganache celebration cake" class="w-full h-60 object-cover" loading="lazy" />
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-stone-900">Velvet Ganache Cake</h3>
+              <span class="text-amber-700 font-extrabold">$38.00</span>
+            </div>
+            <p class="text-stone-600 text-sm mb-4">Rich 70% dark cocoa sponge layered with silky espresso buttercream and berries.</p>
+            <a href="menu.html" class="text-amber-700 font-semibold text-sm hover:underline">View in Menu &rarr;</a>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-amber-100">
+          <img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=800&q=80" alt="Artisan country sourdough boule" class="w-full h-60 object-cover" loading="lazy" />
+          <div class="p-6">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="text-xl font-bold text-stone-900">Country Heritage Sourdough</h3>
+              <span class="text-amber-700 font-extrabold">$8.00</span>
+            </div>
+            <p class="text-stone-600 text-sm mb-4">Crisp caramelized crust with a tender, tangy interior fed by our 9-year-old starter.</p>
+            <a href="menu.html" class="text-amber-700 font-semibold text-sm hover:underline">View in Menu &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="bg-amber-900 text-white py-16">
+      <div class="max-w-5xl mx-auto px-4 text-center space-y-6">
+        <h2 class="text-3xl font-extrabold">Tried Our Pastries? Share Your Experience!</h2>
+        <p class="text-amber-100 max-w-xl mx-auto">Sign in to your Trex Bakery member account to leave a verified review or reach out directly via email.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="reviews.html" class="bg-white text-amber-900 font-bold px-6 py-3 rounded-full shadow hover:bg-amber-50 transition">Read &amp; Write Reviews</a>
+          <a href="mailto:orders@trexbakery.com" class="border border-white/40 text-white font-semibold px-6 py-3 rounded-full hover:bg-white/10 transition">Email: orders@trexbakery.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-stone-950 text-stone-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-white text-xl font-extrabold mb-3">Trex Bakery</h3>
+        <p class="text-sm leading-relaxed">Handcrafted home bakery bringing warm artisan breads, flaky pastries, and custom celebration cakes to your table.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-3">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="menu.html" class="hover:text-amber-400">Full Bakery Menu</a></li>
+          <li><a href="about.html" class="hover:text-amber-400">About Our Kitchen</a></li>
+          <li><a href="reviews.html" class="hover:text-amber-400">Customer Reviews</a></li>
+          <li><a href="login.html" class="hover:text-amber-400">Member Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-3">Direct Contact</h4>
+        <p class="text-sm">Email: <a href="mailto:orders@trexbakery.com" class="text-amber-400 hover:underline">orders@trexbakery.com</a></p>
+        <p class="text-sm mt-1">Hours: Mon – Sat, 7:00 AM – 7:00 PM</p>
+        <p class="text-sm mt-1">Location: Baker's Lane, Kampala</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 mt-10 pt-6 border-t border-stone-800 text-xs text-center">
+      &copy; 2026 Trex Bakery. All rights reserved.
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
